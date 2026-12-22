@@ -1,5 +1,5 @@
 ---
 web_version: "v0.1.4"
-enable_2fa: false
+enable_2fa: true
 mouse_absolute_mode: true
 
